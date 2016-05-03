@@ -2,6 +2,7 @@ This page provides an overview of the current capabilities of Boreas.
 
 ## Reporting a symptom
 To report a symptom:
+
 1. Select a symptom category (eyes/nose/breathing)
 2. Select a symptom from the dropdown
 3. Select intensity
@@ -11,6 +12,7 @@ To report a symptom:
 
 ## Selecting layers to display
 To select a layer:
+
 1. Expand the "Select Data Layers" panel on the left-hand side
 2. Choose the layer(s) you'd like to visualize. Please note you might need to zoom out at country level in order to see data.
 3. Select a date to see how data has changed over time.
