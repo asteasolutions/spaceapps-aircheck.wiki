@@ -21,6 +21,13 @@ To select a layer:
 
 The "Reported symptoms" layer contains auto-generated data for April 24 which you may use for testing purposes.
 
+## Plotting charts
+To view a sample chart showing the reported symptoms and atmospheric data for a specific period of time, simply scroll down. Currently we are only plotting the Carbon Monoxide levels between May 1 and May 10; compared with the number of reported symptoms.
+
+The calculated correlation is printed on the screen below the chart.
+
+![A sample chart](https://scontent-vie1-1.xx.fbcdn.net/v/t1.0-9/13221613_1136336936405777_5313075316884060237_n.png?oh=c39f1651a6807e2e36bff6c385a04d3b&oe=57A99695)
+
 ## Other features
-1. Correlation between symptoms and data is calculated on the backend, but not yet displayed.
+1. Picking a date range and layer(s) for plotting is not yet implemented.
 2. Predictions on users getting symptoms is not yet implemented.
