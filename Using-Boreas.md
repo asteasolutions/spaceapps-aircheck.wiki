@@ -31,3 +31,4 @@ The calculated correlation is printed on the screen below the chart.
 ## Other features
 1. Picking a date range and layer(s) for plotting is not yet implemented.
 2. Predictions on users chance of experiencing symptoms is not yet implemented.
+3. The 'Get Tile Coordinates' and 'Get Dummy Data' buttons are used for testing purposes only.
